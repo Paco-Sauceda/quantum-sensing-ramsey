@@ -1,4 +1,4 @@
-# Quantum Sensing Demo 1: a qubit as a magnetometer
+# Quantum Sensing Demo 2: a qubit as a magnetometer
 
 Demo for our Quantum Computing presentation (Prof. Glauner, DIT Deggendorf, WS 26/27) on **GPS-free navigation with quantum magnetometers**. It rebuilds the physics inside a quantum magnetometer with qubits in Qiskit, and shows where entanglement helps and where decoherence takes the gain away.
 

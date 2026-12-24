@@ -1,4 +1,4 @@
-"""Slide-ready figures for Demo 1. One visual style for every figure in the talk."""
+"""Slide-ready figures for Demo 2. One visual style for every figure in the talk."""
 
 from __future__ import annotations
 
